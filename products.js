@@ -1,4 +1,5 @@
 // 편별 상품. [이름, 쿠팡 링크, 네이버 링크, 네이버 표시]  표시: ''=같은 상품, 's'=비슷한 상품, 'q'=개수·용량이 다름
+// label: 편 번호가 없는 영상의 표시 이름(번호는 0)
 // open: 영상 공개 시각(한국 시간). 그 전에는 페이지에 보이지 않음. 공개 시각이 바뀌면 여기도 바꿀 것.
 const cp=id=>'https://link.coupang.com/a/'+id,nv=id=>'https://naver.me/'+id;
 const re=(page,item,vendor,trace,req,token,rest)=>`https://link.coupang.com/re/AFFSDP?lptag=AF9071290&pageKey=${page}&itemId=${item}&vendorItemId=${vendor}&traceid=${trace}&requestid=${req}&token=${token}&${rest}`;
@@ -55,5 +56,43 @@ const EPISODES=[
 {no:17,topic:'대용량 가습기',title:'가습기 살 때 이것부터 보세요! 대용량 가습기 3종',items:[
  ['Rotima 대용량 초음파 가습기 4L',cp('iWAwiybJAW')],
  ['홈해락 대용량 가습기 4구 분사 4L',cp('iWAwoDqDsG')],
- ['신일 초음파 가습기',cp('iWAwuJjDgW')]]}
+ ['신일 초음파 가습기',cp('iWAwuJjDgW')]]},
+{no:9,topic:'만 원 이하 살림템',title:'만 원도 안 되는 살림 꿀템 3가지',items:[
+ ['행복한세상 솔방울 가습기 중 15개',cp('iMLdlKF2Hc')],
+ ['고즈닝 좁은현관 슬림 신발장 정리대 3단',cp('iMLdlO3jrw'),nv('56XnTtZx'),'s'],
+ ['월드크린 실리콘 수세미 장갑 양손 세트',cp('iMLdlUv4Dc'),nv('FYriGeQl'),'s']]},
+{no:8,topic:'겨울 옷·이불 정리',title:'옷장 꽉 찼다면? 겨울 옷·이불 정리템 3가지',items:[
+ ['타리홈스 대형 진공 압축팩 4P + 전용펌프',cp('iMLdlx1nDE'),nv('FM97zvI5'),'s'],
+ ['모노리움 니트 세탁망 2개',cp('iMLdlCDlq8'),nv('GLh0P1Ug'),'s'],
+ ['코멧 홈 접이식 대형 빨래건조대',cp('iMLdlF0qZ2'),nv('FoX0DPus'),'s']]},
+{no:7,topic:'만 원대 주방템',title:'주방이 편해지는 만 원대 꿀템 3가지',items:[
+ ['소노리떼 국산 실리콘 냄비 1200ml',cp('iMLdljZKs8'),nv('5FDG9gy5'),'s'],
+ ['하코리 냉장고 정리 대형 트레이 4개',cp('iMLdlnABxI'),nv('x52z7Tam'),'s'],
+ ['코멧 키친 서랍형 에그트레이 32구',cp('iMLdltet88'),nv('G2Yt1IaJ'),'s']]},
+{no:6,topic:'욕실 곰팡이와 냄새',title:'겨울 욕실 곰팡이·냄새, 이 3가지로 끝',items:[
+ ['에코후레쉬 실리콘 곰팡이 제거젤 220ml 2개',cp('iMLdk29ua4'),nv('5CCgYcqn'),'s'],
+ ['오브메이트 싹차단 욕실 배수구 트랩',cp('iMLdk8eawm'),nv('x3cnWVXw'),'s'],
+ ['마벨인홈 논슬립 욕실 발매트',cp('iMLdldWe7w'),nv('5SKVeXnn'),'s']]},
+{no:5,topic:'겨울 방한템',title:'난방 틀어도 춥다면? 겨울 방한템 3가지',items:[
+ ['케이맥스 충전식 손난로 5000mAh',cp('iMLdkLwf7c'),nv('5IfZYOBn'),'s'],
+ ['만만템 보온 물주머니 2L 커버 포함',cp('iMLdkRBRsG'),nv('xTy9IdwO'),'s'],
+ ['집코리아 보온 단열벽지 5T',cp('iMLdkWPVBc'),nv('IMZcXHBV'),'s']]},
+{no:4,topic:'욕실 청소솔',title:'욕실 청소, 아직도 허리 굽혀서 해요?',items:[
+ ['젠이드 6세대 무선 전동 청소솔 6in1',cp('iMiscXjd9M')]]},
+{no:3,topic:'주방 꿀템',title:'안 쓰면 고생하는 주방 꿀템 3가지',items:[
+ ['노멀라이프 미니 냉동 음식물 쓰레기통',cp('iMiscIgugm')],
+ ['르리브 톡비움 원터치 싱크대 음식물 거치대',cp('iMiscMVl8K')],
+ ['코멧 키친 접이식 레인지 가림막 + 파우치',cp('iMiscR4qcu')]]},
+{no:2,topic:'난방비 아끼는 살림템',title:'난방비 아끼는 겨울 살림템 3가지',items:[
+ ['뽁순이 물없이 붙이는 더블 단열 뽁뽁이',cp('iMiscvGcVg')],
+ ['에코와이드 끼우는 문풍지 M',cp('iMiscABjKC')],
+ ['시홈 모던라이트 충전식 보풀제거기',cp('iMiscDyAQC')]]},
+{no:1,topic:'김장 준비',title:'김장 앞두고 이거 없으면 고생해요 김장템 3가지',items:[
+ ['로미나 국산 김장매트 중형',cp('iMischazh6')],
+ ['정철물 특대형 김장봉투 100x120',cp('iMiscmGYns')],
+ ['GINAPICK 쫀착랩 실리콘 만능 덮개 12개 세트',cp('iMiscqu2RE')]]},
+{no:0,label:'싱크대편',topic:'싱크대 정리',title:'안 쓰면 손해 보는 싱크대 정리템 3가지',items:[
+ ['라임키친 무타공 접착식 슬라이딩 선반',cp('iImaDJ45UO')],
+ ['하루넬 높이조절 후라이팬 냄비 정리대 5단',cp('iImaDPgKSi')],
+ ['플레이트라벨 비닐봉투정리함 6개',cp('iImaDTQRAO')]]}
 ];
