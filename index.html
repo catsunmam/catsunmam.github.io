@@ -88,14 +88,14 @@ nav button[aria-pressed=true]:hover{background:var(--deep)}
 <main class="wrap"><div id="list"></div>
 <p class="none" id="none" hidden>찾는 상품이 없어요. 편 번호만 숫자로 넣어 보세요.</p></main>
 <footer><div class="wrap">
-<p>"유사품"은 영상에 나온 제품과 브랜드나 모델이 다를 수 있어요. "구성 다름"은 개수나 용량이 달라요.</p>
+<p>"네이버 추천"은 영상에 나온 제품과 브랜드나 모델이 다를 수 있어요. "구성 다름"은 개수나 용량이 달라요.</p>
 <p>가격과 재고는 자주 바뀌니 구매 전에 판매 페이지에서 확인해 주세요.</p>
 </div></footer>
 <script src="products.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const note={s:'유사품',q:'구성 다름'};
+const note={s:'추천',q:'구성 다름'};
 const eps=EPISODES.filter(e=>!e.open||Date.now()>=Date.parse(e.open)).sort((a,b)=>b.no-a.no);
 const btn=(cls,url,name,sub)=>`<a class="b ${cls}" href="${esc(url)}" target="_blank" rel="sponsored noopener">${name}${sub?`<small>${sub}</small>`:''}</a>`;
 $('list').innerHTML=eps.map(e=>`<article id="ep${e.no}"><h2><span>${e.no}편</span>${esc(e.topic)}</h2><ol>${e.items.map(([name,c,n,m],i)=>`<li${n?'':' class="one"'}><em>${e.no}편</em><a class="p" href="${esc(c)}" target="_blank" rel="sponsored noopener"><img src="img/${e.no}-${i+1}.webp" width="56" height="56" loading="lazy" alt=""><span>${esc(name)}</span></a>${btn('c',c,'쿠팡')}${n?btn('n',n,'네이버',note[m]):''}</li>`).join('')}</ol></article>`).join('');
