@@ -10,73 +10,95 @@
 <style>
 :root{--pink:#f2808a;--deep:#b8324a;--brown:#43281d;--soft:#7a5b4e;--yellow:#ffd22e;--blush:#fff0f0;--line:#f3d3d3}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:var(--brown);color-scheme:light;font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
-h1,h2,.no{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
-.wrap{max-width:680px;margin:0 auto;padding-inline:18px}
-header{background-color:var(--pink);background-image:radial-gradient(circle,#ffe9e2 5px,transparent 5.6px),radial-gradient(circle,#ffe9e2 5px,transparent 5.6px);background-size:56px 56px;background-position:0 0,28px 28px;overflow:hidden}
-header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:end;gap:6px;padding-top:22px}
-header img{display:block;width:100%;height:auto}
-.sign{align-self:center;background:#fff;border-radius:20px;padding:16px 14px;margin-bottom:18px}
-h1{font-size:clamp(29px,8.4vw,46px)}
-.sign p{margin:8px 0 0;font-size:15px;line-height:1.45;color:var(--soft)}
-.ad{background:var(--brown);color:#fff;font-size:13.5px;line-height:1.5}
-.ad p{margin:0;padding-block:10px}
-.find{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding-block:12px 10px}
-label{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
-input{width:100%;height:50px;border:2px solid var(--brown);border-radius:14px;padding:0 16px;font:500 16px "Noto Sans KR",sans-serif;color:var(--brown);background:#fff}
+body{margin:0;background:#fff;color:var(--brown);color-scheme:light;font:15px/1.35 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+.wrap{max-width:680px;margin:0 auto;padding-inline:12px}
+header{background-color:var(--pink);background-image:radial-gradient(circle,#ffe9e2 4px,transparent 4.6px),radial-gradient(circle,#ffe9e2 4px,transparent 4.6px);background-size:44px 44px;background-position:0 0,22px 22px;overflow:hidden}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+header img{display:block;width:104px;height:auto;align-self:flex-start;margin-top:4px}
+h1{font-size:25px;background:#fff;border-radius:14px;padding:10px 14px}
+.ad{background:var(--brown);color:#fff;font-size:13px;line-height:1.4}
+.ad p{margin:0 auto;padding-block:6px}
+.find{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line);padding-block:8px 6px}
+input{width:100%;height:44px;border:2px solid var(--brown);border-radius:12px;padding:0 14px;font:500 16px "Noto Sans KR",sans-serif;color:var(--brown);background:#fff}
 input::placeholder{color:#8d7267}
-nav{display:flex;gap:8px;overflow-x:auto;padding:10px 18px 4px;margin:0 -18px;scrollbar-width:none}
+nav{display:flex;gap:6px;overflow-x:auto;padding:6px 12px 0;margin:0 -12px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
-nav button{flex:none;min-width:52px;height:44px;border:0;border-radius:22px;background:var(--blush);color:var(--deep);font:700 15px "Noto Sans KR",sans-serif;cursor:pointer}
+nav button{flex:none;min-width:48px;height:40px;border:0;border-radius:20px;background:var(--blush);color:var(--deep);font:700 14px "Noto Sans KR",sans-serif;cursor:pointer}
 nav button[aria-pressed=true]{background:var(--deep);color:#fff}
-article{padding:26px 0 24px;border-bottom:10px solid var(--blush);scroll-margin-top:150px}
-.head{display:flex;gap:14px;align-items:center}
-.no{flex:none;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:var(--yellow);font-size:21px}
-h2{font-size:23px}
-.head p{margin:3px 0 0;color:var(--soft);font-size:14.5px;line-height:1.4}
-ol{list-style:none;margin:8px 0 0;padding:0}
-li{padding:16px 0 4px}
-li+li{border-top:1px solid var(--line);margin-top:12px}
-li b{display:block;font-weight:700;line-height:1.4}
-.go{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
-.go.one{grid-template-columns:1fr}
-a.b{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;border-radius:14px;text-decoration:none;font-weight:700;font-size:15.5px;line-height:1.25;padding:6px 8px;text-align:center}
+article{scroll-margin-top:104px}
+h2{display:flex;align-items:center;gap:8px;font-size:18px;background:var(--blush);margin-inline:-12px;padding:5px 12px}
+h2 span{background:var(--yellow);border-radius:12px;padding:3px 9px;font-size:15px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:minmax(0,1fr) 54px 54px;gap:6px;align-items:center;padding:5px 0}
+li.one{grid-template-columns:minmax(0,1fr) 54px}
+li em{display:none}
+li+li{border-top:1px solid var(--line)}
+.p{display:grid;grid-template-columns:56px minmax(0,1fr);gap:9px;align-items:center;color:inherit;text-decoration:none;font-weight:500;font-size:14.5px}
+.p img{display:block;width:56px;height:56px;object-fit:contain;border-radius:8px;background:#fff}
+.p span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.b{display:flex;flex-direction:column;align-items:center;justify-content:center;height:46px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;line-height:1.2;text-align:center}
 .c{background:var(--deep);color:#fff}
 .n{background:#fff;color:#0a6b3a;border:2px solid #0a8a4a}
-a.b small{font-weight:500;font-size:13px}
-a.b:active{transform:translateY(1px)}
+.b small{font-weight:500;font-size:12px;letter-spacing:-.03em}
+.b:active{transform:translateY(1px)}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 .none{padding:48px 0;text-align:center}
-footer{background:var(--blush);font-size:14px;line-height:1.6;padding-block:24px 40px}
-footer p{margin:0 0 8px}
+footer{background:var(--blush);font-size:13.5px;line-height:1.55;padding-block:18px 32px;margin-top:10px}
+footer p{margin:0 0 6px}
 [hidden]{display:none!important}
+@media(min-width:640px){
+#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-block:14px}
+.wrap{max-width:900px;padding-inline:18px}
+article{border:1px solid var(--line);border-radius:14px;overflow:hidden;padding-inline:12px}
+nav{padding-inline:0;margin:0}
+}
+@media(min-width:1000px){
+.wrap{max-width:1840px;padding-inline:28px}
+#list{grid-template-columns:repeat(auto-fill,minmax(146px,1fr));gap:10px;padding-block:12px}
+article,ol{display:contents}
+h2{display:none}
+li,li.one{position:relative;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;gap:5px;padding:7px;border:1px solid var(--line);border-radius:12px}
+li.one .c{grid-column:1/-1}
+li em{display:block;position:absolute;top:6px;left:6px;z-index:1;background:var(--yellow);border-radius:10px;padding:2px 8px;font:400 14px/1.3 Jua,"Noto Sans KR",sans-serif}
+.p{grid-column:1/-1;grid-template-columns:minmax(0,1fr);align-content:start;gap:5px;font-size:13.5px;line-height:1.3}
+.p img{width:100%;height:108px}
+.p span{-webkit-line-clamp:2;min-height:2.6em}
+.b{height:36px;border-radius:8px;font-size:13px;line-height:1.1}
+h1{font-size:26px;padding:8px 14px}
+header .wrap{height:72px}
+header img{width:94px}
+.find .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:center}
+nav{flex-wrap:wrap;overflow:visible;padding:0}
+nav button:hover{background:#ffdcdc}
+nav button[aria-pressed=true]:hover{background:var(--deep)}
+.p:hover span{text-decoration:underline}
+.c:hover{background:#9c2439}
+.n:hover{background:#eaf7ef}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="sign"><h1>냥순여사 상품&nbsp;모음</h1><p>영상에서 본 편&nbsp;번호로 찾아보세요.</p></div>
-<img src="hero.webp" width="560" height="583" alt="노란 고무장갑을 끼고 손을 흔드는 냥순여사">
-</div></header>
-<div class="ad"><p class="wrap">광고 · 이 페이지는 쿠팡 파트너스와 네이버 쇼핑 커넥트 활동의 일환으로, 구매가 발생하면 일정액의 수수료를 제공받습니다.</p></div>
+<header><div class="wrap"><h1>냥순여사 상품 모음</h1><img src="hero.webp" width="560" height="583" alt=""></div></header>
+<div class="ad"><p class="wrap">광고 · 쿠팡 파트너스와 네이버 쇼핑 커넥트 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p></div>
 <div class="find"><div class="wrap">
-<label for="q">편 번호나 상품 이름</label>
-<input id="q" type="search" placeholder="예: 25, 뽁뽁이" autocomplete="off" enterkeyhint="search">
+<input id="q" type="search" placeholder="편 번호나 상품 이름 (예: 22, 귀마개)" aria-label="편 번호나 상품 이름" autocomplete="off" enterkeyhint="search">
 <nav id="nav" aria-label="편 번호 바로 가기"></nav>
 </div></div>
 <main class="wrap"><div id="list"></div>
 <p class="none" id="none" hidden>찾는 상품이 없어요. 편 번호만 숫자로 넣어 보세요.</p></main>
 <footer><div class="wrap">
-<p>"비슷한 상품"은 영상에 나온 제품과 브랜드나 모델이 다를 수 있어요. "구성이 달라요"는 개수나 용량이 달라요.</p>
+<p>"유사품"은 영상에 나온 제품과 브랜드나 모델이 다를 수 있어요. "구성 다름"은 개수나 용량이 달라요.</p>
 <p>가격과 재고는 자주 바뀌니 구매 전에 판매 페이지에서 확인해 주세요.</p>
 </div></footer>
 <script src="products.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const note={s:'비슷한 상품',q:'구성이 달라요'};
+const note={s:'유사품',q:'구성 다름'};
 const eps=EPISODES.filter(e=>!e.open||Date.now()>=Date.parse(e.open)).sort((a,b)=>b.no-a.no);
 const btn=(cls,url,name,sub)=>`<a class="b ${cls}" href="${esc(url)}" target="_blank" rel="sponsored noopener">${name}${sub?`<small>${sub}</small>`:''}</a>`;
-$('list').innerHTML=eps.map(e=>`<article id="ep${e.no}"><div class="head"><div class="no">${e.no}편</div><div><h2>${esc(e.topic)}</h2><p>${esc(e.title)}</p></div></div><ol>${e.items.map(([name,c,n,m])=>`<li><b>${esc(name)}</b><div class="go${n?'':' one'}">${btn('c',c,'쿠팡에서 보기')}${n?btn('n',n,'네이버에서 보기',note[m]):''}</div></li>`).join('')}</ol></article>`).join('');
+$('list').innerHTML=eps.map(e=>`<article id="ep${e.no}"><h2><span>${e.no}편</span>${esc(e.topic)}</h2><ol>${e.items.map(([name,c,n,m],i)=>`<li${n?'':' class="one"'}><em>${e.no}편</em><a class="p" href="${esc(c)}" target="_blank" rel="sponsored noopener"><img src="img/${e.no}-${i+1}.webp" width="56" height="56" loading="lazy" alt=""><span>${esc(name)}</span></a>${btn('c',c,'쿠팡')}${n?btn('n',n,'네이버',note[m]):''}</li>`).join('')}</ol></article>`).join('');
 $('nav').innerHTML=eps.map(e=>`<button type="button" data-n="${e.no}" aria-pressed="false">${e.no}편</button>`).join('');
 const show=()=>{
   const q=$('q').value.trim().toLowerCase().replace(/\s+/g,''),num=q.match(/^(\d+)편?$/);let hit=0;
@@ -86,7 +108,7 @@ const show=()=>{
 };
 $('q').addEventListener('input',show);
 $('nav').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;$('q').value=b.getAttribute('aria-pressed')==='true'?'':b.dataset.n;show();document.querySelector('.find').scrollIntoView()});
-const go=()=>{const m=location.hash.match(/^#ep(\d+)$/);if(m&&$('ep'+m[1])){$('q').value='';show();$('ep'+m[1]).scrollIntoView()}};
+const go=()=>{const m=location.hash.match(/^#ep(\d+)$/);if(m&&$('ep'+m[1])){const pc=matchMedia('(min-width:1000px)').matches;$('q').value=pc?m[1]:'';show();if(!pc)$('ep'+m[1]).scrollIntoView()}};
 addEventListener('hashchange',go);go();
 }
 </script>
